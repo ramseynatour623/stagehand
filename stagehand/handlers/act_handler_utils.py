@@ -101,6 +101,7 @@ async def scroll_to_next_chunk(ctx: MethodHandlerContext) -> None:
                 "xpath": {"value": ctx.xpath, "type": "string"},
             },
         )
+        raise e
 
 
 async def scroll_to_previous_chunk(ctx: MethodHandlerContext) -> None:
@@ -181,6 +182,7 @@ async def scroll_to_previous_chunk(ctx: MethodHandlerContext) -> None:
                 "xpath": {"value": ctx.xpath, "type": "string"},
             },
         )
+        raise e
 
 
 async def scroll_element_into_view(ctx: MethodHandlerContext) -> None:
@@ -206,6 +208,7 @@ async def scroll_element_into_view(ctx: MethodHandlerContext) -> None:
                 "xpath": {"value": ctx.xpath, "type": "string"},
             },
         )
+        raise e
 
 
 async def scroll_element_to_percentage(ctx: MethodHandlerContext) -> None:
@@ -277,6 +280,7 @@ async def scroll_element_to_percentage(ctx: MethodHandlerContext) -> None:
                 "args": {"value": json.dumps(ctx.args), "type": "object"},
             },
         )
+        raise e
 
 
 async def fill_or_type(ctx: MethodHandlerContext) -> None:
@@ -297,6 +301,7 @@ async def fill_or_type(ctx: MethodHandlerContext) -> None:
                 "xpath": {"value": ctx.xpath, "type": "string"},
             },
         )
+        raise e
 
 
 async def press_key(ctx: MethodHandlerContext) -> None:
@@ -331,6 +336,7 @@ async def press_key(ctx: MethodHandlerContext) -> None:
                 },
             },
         )
+        raise e
 
 
 async def click_element(ctx: MethodHandlerContext) -> None:
@@ -393,6 +399,7 @@ async def fallback_locator_method(ctx: MethodHandlerContext) -> None:
                 "args": {"value": json.dumps(ctx.args), "type": "object"},
             },
         )
+        raise e
 
 
 async def handle_possible_page_navigation(
